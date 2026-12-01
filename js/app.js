@@ -76,3 +76,18 @@ console.log("....assignment 5 Greeting that Loop three names...")
  for(let name of names){
     greeting(name)
  }
+
+
+ function palindrome(str) {
+    let reversedStr = str.split('');
+    console.log(reversedStr);
+    reversedStr = reversedStr.reverse();
+    console.log(reversedStr)
+    let revvedStr = reversedStr.join('');
+    console.log(revvedStr);
+    return str === revvedStr;
+  }
+  console.log(palindrome("man"));
+  
+//  [ "r" "a" "c" "e" "c" "a" "r" ]
+
